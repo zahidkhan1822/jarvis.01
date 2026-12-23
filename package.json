@@ -1,0 +1,1 @@
+{"description":"JARVIS — Md ka movie-style AI assistant (vanilla HTML/CSS/JS, no build step)","name":"jarvis-01","private":true,"scripts":{"check":"node --check js/brain.js && node --check js/store.js && node --check js/voice.js && node --check js/app.js && node --check sw.js","test":"node tests/brain.test.js"},"version":"1.0.0"}
